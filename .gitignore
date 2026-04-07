@@ -1,0 +1,6 @@
+*.exe
+*.prof
+*.test
+.idea/
+.claude/
+
